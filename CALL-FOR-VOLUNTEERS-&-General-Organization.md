@@ -1,4 +1,4 @@
-## We need (please candidate looking only for top level experts) : 
+## We need (please candidate, looking only for top level experts) : 
 - Top level Senior Project Manager
 - Public Health experts (Doctors, Epidemiologist...) : specifications & communications
 - Lawyers experts in medical data & GDPR : specifications
