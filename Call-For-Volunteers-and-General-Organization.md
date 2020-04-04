@@ -8,7 +8,7 @@
 - Computer/Network Operations Experts
 
 ## General rules : 
-- Eficiency, openminded, empathy, constructive
+- Efficiency, openminded, empathy, constructive
 - Use of # hashtags to allow search in text
 
 ## Phases (parallelized when possible) : 
