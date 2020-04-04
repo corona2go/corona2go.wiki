@@ -7,8 +7,8 @@
 - Backoffice Software Experts
 - Computer/Network Operations Experts
 
-## General rule : 
-- Efficiency, openminded, empathy, constructive
+## General rules : 
+- Eficiency, openminded, empathy, constructive
 - Use of # hashtags to allow search in text
 
 ## Phases (parallelized when possible) : 
