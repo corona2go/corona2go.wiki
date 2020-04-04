@@ -1,16 +1,16 @@
-## We need (please candidate) : 
-- top level senor project manager
-- public health people (doctors, epidemiologist...) : specifications & communications
-- lawyers experts in medical data & GDPR : specifications
-- commmunity managers and lobbyist (per country) : communications
-- mobile expert developers
-- backoffice software expert developers
+## We need (please candidate looking only for top level experts) : 
+- Top level Senior Project Manager
+- Public Health experts (Doctors, Epidemiologist...) : specifications & communications
+- Lawyers experts in medical data & GDPR : specifications
+- Commmunities managers and lobbyists (country based) : coherent communications
+- Mobile Software Experts
+- Backoffice Software Developers
 
 ## General rule : 
 - Efficiency, openminded, empathy, constructive
 - Use of # hashtags to allow search in text
 
-## Phases (as parallelized as possible but organized) : 
+## Phases (parallelized when possible) : 
 1. General Specifications & Organization on :
 - 1.1. specifications updates and reviews (health experts, lawyers experts, software developpers experts)
 - 1.2. project organization (project management, who do what and when, planning, rules, tools)
