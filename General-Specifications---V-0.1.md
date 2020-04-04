@@ -33,9 +33,9 @@
 6. Regional rules may be applied based on _rough_ mobile phone location (e.g. radio base station identifier), including #ContagiosityStatus definitions and rules the #MobileApp user has to apply to for every status.
 
 7. The #MobileApp shall store in the user mobile phone only a dedicated #CloseContactsIdsPhoneDatabase with other #ID's of #MobileApp users :
-- that have been within a TBD relative distance (regional parameter) of the #MobileApp user mobile phone 
-- (TBC) during at least a TBD duration (regional parameter)
-- keep those informations for a TBD duration regarding contagiosity period (regional parameter)
+- 7.1. that have been within a TBD relative distance (regional parameter) of the #MobileApp user mobile phone 
+- 7.2. (TBC) during at least a TBD duration (regional parameter)
+- 7.3. keep those informations for a TBD duration regarding contagiosity period (regional parameter)
 in a secured and confidential manner.  
 
 8. The #MobileApp shall regularly get the data from the #ContagiousDatabase to reconcile with its #CloseContactsIdsPhoneDatabase in a secured and confidential manner. "Regularly" is TBD (may be after a certain amount of new contacts, after moves, within a maximum of TBD hours...) (regional parameter). The good functionning status of the reconciliation process shall be part of the QR Control and is TBD (may be last date/hour reconciliation).
