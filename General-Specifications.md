@@ -1,12 +1,14 @@
-1. The mobile app shall display a contagiosity status with a QR code granting access to outside giving personal status regarding contagiosity
+"mobile app" refer to the app to be coded.
 
-2. Each mobile app shall have a unique identifier
+1. The "mobile app" shall display a contagiosity status with a QR code. Status may be "unknown", "contagious", "imune", "have met contagious" 
 
-3. QR code may be readable by authorities and authorized persons with a specific mobile app 
+2. Each "mobile app" shall have a unique anonymous identifier (id). This "id" shall be anonymous and cannot be related to a user outside of the mobile phone.
 
-4. QR code shall regularly change to garanty authenticity, integrity, normal operation of the mobile app and related exchanged data. Update frequency is TBD and shall be synchronized with the specific mobile app
+3. QR code may be readable by authorities and authorized persons with a "code reading mobile app"
 
-5. Only authorized persons like doctors, may change the status
+4. QR code shall regularly change to garanty authenticity, integrity, refreshing of informations, normal operation of the mobile app and related exchanged data. Update frequency is TBD and shall be synchronized with the "code reading mobile app"
+
+5. Only authorized persons like doctors, may change the status using a secured procedure TBD. This could be done on the mobile phone of the owner, but remote modification respecting confidentiality should be an option.
 
 6. Regional rules may be applied based on rough mobile phone location (e.g. radio base station identifier)
 
