@@ -1,19 +1,25 @@
 ## Definitions
 
 1. #MobileApp refers to the app to be coded.
-2. #ID refer to a unique id identifying the #MobileApp user. This #ID shall be totally anonymous. 
-3. (regional parameter) refer to a parameter that may be changed by local authorities from a #BackofficeApp
-4. #ContagiousDatabase refer to centralized database(s) containing current contagious #ID only.
+2. #ID is a unique string/number identifying the #MobileApp user. This #ID shall be totally anonymous. 
+3. #ContagiosityStatus is the contagiosity status of the #MobileApp user.
+4. #CodeReadingMobilApp is an app able to decode the QR Code and display authorizations of the #MobileApp.
+5. #ContagiousDatabase refer to centralized database(s) containing current contagious #ID only.
+6. (regional parameter) refer to a parameter that may be changed by local authorities from a #BackofficeApp
+7. TBC : To Be Confirmed
+8. TBD : To Be Defined
 
 ## Specifications
 
-1. The #MobileApp shall display a Contagiosity status" with a QR code. Status may be "unknown", "PCR tested negative" "contagious", "acquired immunity", "met contagious people" (regional parameters).
+1. The #MobileApp shall display a #ContagiosityStatus with a QR code. Status may be "unknown", "PCR tested negative" "contagious", "acquired immunity", "met contagious people" (regional parameters).
 
-2. Each "mobile app" shall have a unique anonymous identifier (id). This "id" shall be anonymous and cannot be related to a person outside of its mobile phone in any case.
+2. Each #MobileApp user shall have a unique anonymous identifier #ID. 
+- 2.1. The #ID shall be anonymous and cannot be related to a person outside of the mobile phone in any case. 
+- 2.2. The #ID shall not be displayed and shall not be readible through the QR Code
 
-3. QR code may be readable by authorities and authorized persons (regional parameter) with a "code reading mobile app"
+3. QR code may be readable by authorities and authorized persons (regional parameter) with a #CodeReadingMobilApp.
 
-4. QR code shall regularly change to garanty authenticity, integrity, refreshing of informations, normal operation of the mobile app and related exchanged data. Update frequency is TBD (regional parameter) and shall be synchronized with the "code reading mobile app"
+4. QR code shall regularly change to garanty authenticity, software and data integrity, refreshing of informations, normal operation of the mobile app and related exchanged data. Update frequency is TBD (regional parameter) and shall be synchronized with the #CodeReadingMobilApp.
 
 5. Only authorized persons (regional parameter) like doctors, may change the status using a secured procedure TBD. This could be done on the mobile phone of the owner, but remote modification respecting confidentiality should be an option.
 
@@ -33,6 +39,8 @@
 
 13. The "mobile app" and related apps shall be deployed in any languages, , and deployable potentially on all smartphones (Android, IOS
 
-13. Several persons may subscribe on a single mobile phone (TBC)
+14. (TBC) #MobileApp may integrates the #CodeReadingMobilApp reading function
 
-14. A person may use several phones (TBC)
+13. (TBC) Several persons may subscribe on a single mobile phone (TBC)
+
+14. (TBC) A person may use several phones (TBC)
