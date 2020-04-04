@@ -56,7 +56,11 @@ in a secured and confidential manner.
 
 12. The user may declare himself in "contagious" status. The mobile app will automatically declare its status as self declare contagious in the central database.
 
-13. The #MobileApp and all related apps shall be deployable in any languages (regional parameter) and on a maximum of mobile phones (Android, IOS...). A list of compatibility shall be maintained. Installed #MobileApp shall be updatable (software, parameters). The #MobileApp user shall be alerted to update. A special 
+13. The #MobileApp and all related apps shall : 
+- 13.1. be deployable in any languages (regional parameter) 
+- 13.2. operates on a maximum of mobile phones types and brands (Android, IOS...). A list of compatibility shall be maintained. 
+- 13.3. be updatable throw the air. The #MobileApp user shall be alerted to update and QR code technical status updated accordingly.
+- 13.4. work with network outages and in area with bad or without communications for a certain duration.
 
 14. (TBC) #MobileApp may integrates the #CodeReadingMobilApp reading function
 
